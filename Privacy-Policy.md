@@ -1,8 +1,4 @@
-Welcome to the nzbget-edge!
-
-## Privacy Policy
-
-nzbget-edge does not collect any data of any kind.
+### nzbget-edge does not collect any data of any kind.
 
 * nzbget-edge has no home server.
 * nzbget-edge doesn't embed any kind of analytic hooks in its code.
