@@ -4,7 +4,7 @@
 * nzbget-edge doesn't embed any kind of analytic hooks in its code.
 
 The only time nzbget-edge connects to a remote server is when you configure your own nzbget server.
-It will periodically connect to that server go get current download updates.
+It will periodically connect to that server go get current download and history status.
 
 The permissions requested are used for the following features only
 * "contextMenus" - download option to send links to your configured nzbget server
